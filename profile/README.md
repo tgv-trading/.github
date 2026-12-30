@@ -1,11 +1,18 @@
 ![Terminal Gravity — 0DTE options research](https://raw.githubusercontent.com/tgv-trading/.github/main/profile/terminal-gravity.jpg)
 
-## From signal to fill
+## Could you have traded at that price?
 
-We test strategies for **SPX, SPY, and QQQ** options that expire the same day. Could we have traded at the price the backtest assumes? We build the tools to find out.
+We study same-day options on SPX, SPY and QQQ. Start with [backtest-audit](https://github.com/tgv-trading/backtest-audit): its example catches a signal that uses future data and a buy priced below the ask.
 
-- **Replay the contract.** Match the strike and expiry to the bid and ask at the moment the signal fired.
-- **Check the risk.** The Risk Gate blocks orders when quotes are stale, limits are breached, or required checks can’t run.
-- **Verify the fill.** Count a trade only when the broker confirms the fill. Keep simulation, paper trading, and live results separate.
+### Research previews
+
+- **[backtest-audit](https://github.com/tgv-trading/backtest-audit)** · Flag future information, early fills, favorable prices and missing costs in trade logs.
+- **[ibkr-mcp](https://github.com/tgv-trading/ibkr-mcp)** · Query an offline IBKR positions CSV through a read-only MCP server.
+- **[zero-dte](https://github.com/tgv-trading/zero-dte)** · Simulate single-contract 0DTE round trips at the ask and bid, net of fees.
+- **[market-replay](https://github.com/tgv-trading/market-replay)** · Replay quote ticks by contract with freshness limits and adverse slippage.
+- **[risk-gate](https://github.com/tgv-trading/risk-gate)** · Check quote age and long-option premium exposure before a simulated order.
+- **[quant-skills](https://github.com/tgv-trading/quant-skills)** · Three agent skills for study design, fill audits and holdout reporting.
+
+These standalone examples use synthetic data. None connects to a broker or places orders.
 
 [Public repositories](https://github.com/orgs/tgv-trading/repositories?type=public) · [Contributing](https://github.com/tgv-trading/.github/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/tgv-trading/.github/blob/main/SECURITY.md)
