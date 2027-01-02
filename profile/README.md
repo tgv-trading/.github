@@ -13,6 +13,11 @@ We study same-day options on SPX, SPY and QQQ. Start with [backtest-audit](https
 - **[risk-gate](https://github.com/tgv-trading/risk-gate)** · Check quote age and long-option premium exposure before a simulated order.
 - **[quant-skills](https://github.com/tgv-trading/quant-skills)** · Three agent skills for study design, fill audits and holdout reporting.
 
+### Research notes
+
+- **2027-01-01** · [Could you have traded at that price?](https://github.com/tgv-trading/.github/blob/main/blog/2027-01-01-could-you-have-traded-at-that-price.md) — Isolating lookahead, ask-to-bid fees, stale quotes, and exposure checks across our six standalone previews.
+- [All research notes](https://github.com/tgv-trading/.github/blob/main/blog/README.md)
+
 These standalone examples use synthetic data. None connects to a broker or places orders.
 
-[Public repositories](https://github.com/orgs/tgv-trading/repositories?type=public) · [Contributing](https://github.com/tgv-trading/.github/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/tgv-trading/.github/blob/main/SECURITY.md)
+[Public repositories](https://github.com/orgs/tgv-trading/repositories?type=public) · [Blog](https://github.com/tgv-trading/.github/blob/main/blog/README.md) · [Contributing](https://github.com/tgv-trading/.github/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/tgv-trading/.github/blob/main/SECURITY.md)
